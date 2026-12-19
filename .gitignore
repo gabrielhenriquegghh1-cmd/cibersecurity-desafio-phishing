@@ -1,0 +1,17 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos temporarios
+*.log
+*.tmp
+
+# Relatorios gerados pelo SET (podem conter dados sensiveis - NAO versionar)
+reports/
+*.xml
+*.html.report
+
+# Credenciais / dados sensiveis - nunca subir para o GitHub
+*.secret
+credentials*
+senhas*
